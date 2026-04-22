@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_meitnerium_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:meitnerium_nugget"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_meitnerium_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_meitnerium_nugget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_meitnerium_nugget"
+    ]
+  }
+}

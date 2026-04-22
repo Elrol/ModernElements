@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_silicon_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:silicon_nugget"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_silicon_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_silicon_nugget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_silicon_nugget"
+    ]
+  }
+}

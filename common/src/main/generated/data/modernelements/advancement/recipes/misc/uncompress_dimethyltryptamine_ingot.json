@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dimethyltryptamine_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:dimethyltryptamine_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_dimethyltryptamine_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dimethyltryptamine_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_dimethyltryptamine_ingot"
+    ]
+  }
+}

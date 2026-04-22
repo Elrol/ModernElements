@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chloroform_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:chloroform_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_chloroform_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chloroform_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_chloroform_ingot"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:thallium_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:thallium_nugget"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:francium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:francium_ingot"
+  }
+}

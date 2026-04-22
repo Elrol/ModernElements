@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_helium_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:helium_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_helium_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_helium_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_helium_block"
+    ]
+  }
+}

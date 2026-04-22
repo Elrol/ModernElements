@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:curium_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:curium_nugget"
+  }
+}

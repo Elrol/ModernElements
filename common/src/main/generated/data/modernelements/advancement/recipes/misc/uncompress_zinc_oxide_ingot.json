@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_zinc_oxide_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_zinc_oxide_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:zinc_oxide_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_zinc_oxide_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_zinc_oxide_ingot"
+    ]
+  }
+}

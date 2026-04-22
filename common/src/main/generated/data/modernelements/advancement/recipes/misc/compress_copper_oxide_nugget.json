@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_copper_oxide_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:copper_oxide_nugget"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_copper_oxide_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_copper_oxide_nugget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_copper_oxide_nugget"
+    ]
+  }
+}

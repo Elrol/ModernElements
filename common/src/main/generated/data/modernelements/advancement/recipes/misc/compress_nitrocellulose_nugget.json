@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nitrocellulose_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:nitrocellulose_nugget"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_nitrocellulose_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_nitrocellulose_nugget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_nitrocellulose_nugget"
+    ]
+  }
+}

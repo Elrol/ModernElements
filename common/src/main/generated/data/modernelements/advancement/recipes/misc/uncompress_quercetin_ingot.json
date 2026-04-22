@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_quercetin_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:quercetin_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_quercetin_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_quercetin_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_quercetin_ingot"
+    ]
+  }
+}

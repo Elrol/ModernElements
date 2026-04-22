@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:glycerin_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:glycerin_ingot"
+  }
+}

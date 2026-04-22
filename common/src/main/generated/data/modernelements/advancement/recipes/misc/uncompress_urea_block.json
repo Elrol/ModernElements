@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_urea_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_urea_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:urea_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_urea_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_urea_block"
+    ]
+  }
+}

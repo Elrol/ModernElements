@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rust_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:rust_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_rust_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rust_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_rust_block"
+    ]
+  }
+}

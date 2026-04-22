@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:barium_sulfate_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:barium_sulfate_nugget"
+  }
+}

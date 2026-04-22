@@ -1,0 +1,154 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "modernelements:item/gas_cylinder_empty",
+		"particle": "modernelements:item/gas_cylinder_empty"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [4, 0, 4],
+			"to": [12, 2, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 4]},
+			"faces": {
+				"north": {"uv": [11.5, 0, 15.5, 1], "texture": "#0"},
+				"east": {"uv": [11.5, 1, 15.5, 2], "texture": "#0"},
+				"south": {"uv": [11.5, 2, 15.5, 3], "texture": "#0"},
+				"west": {"uv": [11.5, 3, 15.5, 4], "texture": "#0"},
+				"up": {"uv": [4, 4, 0, 0], "texture": "#0"},
+				"down": {"uv": [4, 4, 0, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "middle",
+			"from": [4.5, 2, 4.5],
+			"to": [11.5, 11, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 2, 4]},
+			"faces": {
+				"north": {"uv": [0, 8, 3.5, 12.5], "texture": "#0"},
+				"east": {"uv": [8, 0, 11.5, 4.5], "texture": "#0"},
+				"south": {"uv": [3.5, 8, 7, 12.5], "texture": "#0"},
+				"west": {"uv": [8, 4.5, 11.5, 9], "texture": "#0"},
+				"up": {"uv": [10.5, 12.5, 7, 9], "texture": "#0"},
+				"down": {"uv": [14, 9, 10.5, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [4, 9, 4],
+			"to": [12, 10, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 9, 4]},
+			"faces": {
+				"north": {"uv": [11.5, 4, 15.5, 4.5], "texture": "#0"},
+				"east": {"uv": [11.5, 4.5, 15.5, 5], "texture": "#0"},
+				"south": {"uv": [11.5, 5, 15.5, 5.5], "texture": "#0"},
+				"west": {"uv": [11.5, 5.5, 15.5, 6], "texture": "#0"},
+				"up": {"uv": [8, 4, 4, 0], "texture": "#0"},
+				"down": {"uv": [8, 4, 4, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "pipe",
+			"from": [7.5, 11, 7.5],
+			"to": [8.5, 14, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 11, 7]},
+			"faces": {
+				"north": {"uv": [0, 12.5, 0.5, 14], "texture": "#0"},
+				"east": {"uv": [0.5, 12.5, 1, 14], "texture": "#0"},
+				"south": {"uv": [1, 12.5, 1.5, 14], "texture": "#0"},
+				"west": {"uv": [1.5, 12.5, 2, 14], "texture": "#0"},
+				"up": {"uv": [13, 9, 12.5, 8.5], "texture": "#0"},
+				"down": {"uv": [10, 12.5, 9.5, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "spout",
+			"from": [7.5, 12, 5.5],
+			"to": [8.5, 13, 7.5],
+			"rotation": {"angle": 0, "axis": "x", "origin": [7, 14, 5]},
+			"faces": {
+				"north": {"uv": [10, 12.5, 10.5, 13], "texture": "#0"},
+				"east": {"uv": [2.5, 12.5, 4, 13], "texture": "#0"},
+				"south": {"uv": [10.5, 12.5, 11, 13], "texture": "#0"},
+				"west": {"uv": [3, 12.5, 4.5, 13], "texture": "#0"},
+				"up": {"uv": [5.5, 14, 5, 12.5], "texture": "#0"},
+				"down": {"uv": [6, 12.5, 5.5, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "valve",
+			"from": [7, 14, 7],
+			"to": [9, 15, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 14, 7]},
+			"faces": {
+				"north": {"uv": [6, 12.5, 7, 13], "texture": "#0"},
+				"east": {"uv": [12.5, 6, 13.5, 6.5], "texture": "#0"},
+				"south": {"uv": [12.5, 6.5, 13.5, 7], "texture": "#0"},
+				"west": {"uv": [7, 12.5, 8, 13], "texture": "#0"},
+				"up": {"uv": [8, 9, 7, 8], "texture": "#0"},
+				"down": {"uv": [12.5, 6, 11.5, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "tip",
+			"from": [7.25, 11.75, 5],
+			"to": [8.75, 13.25, 5.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 12, 5]},
+			"faces": {
+				"north": {"uv": [11.5, 7, 12.5, 8], "texture": "#0"},
+				"east": {"uv": [12.5, 7, 13, 8], "texture": "#0"},
+				"south": {"uv": [11.5, 8, 12.5, 9], "texture": "#0"},
+				"west": {"uv": [8, 12.5, 8.5, 13.5], "texture": "#0"},
+				"up": {"uv": [13.5, 8.5, 12.5, 8], "texture": "#0"},
+				"down": {"uv": [9.5, 12.5, 8.5, 13], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"gui": {
+			"rotation": [30, 135, 0],
+			"translation": [0, 1.5, 0],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"fixed": {
+			"translation": [0, 0, -1]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 0, 0.5],
+			"scale": [1.5, 1.5, 1.5]
+		}
+	},
+	"groups": [
+		{
+			"name": "tank",
+			"origin": [4, 9, 4],
+			"color": 0,
+			"children": [0, 1, 2]
+		},
+		{
+			"name": "spout",
+			"origin": [8, 12, 5],
+			"color": 0,
+			"children": [3, 4, 5, 6]
+		}
+	]
+}

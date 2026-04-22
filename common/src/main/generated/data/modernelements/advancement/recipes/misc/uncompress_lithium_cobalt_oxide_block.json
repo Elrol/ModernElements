@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lithium_cobalt_oxide_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:lithium_cobalt_oxide_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_lithium_cobalt_oxide_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lithium_cobalt_oxide_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_lithium_cobalt_oxide_block"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_germanium_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:germanium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_germanium_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_germanium_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_germanium_ingot"
+    ]
+  }
+}

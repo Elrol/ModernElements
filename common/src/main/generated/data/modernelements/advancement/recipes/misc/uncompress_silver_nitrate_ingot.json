@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_silver_nitrate_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:silver_nitrate_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_silver_nitrate_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_silver_nitrate_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_silver_nitrate_ingot"
+    ]
+  }
+}

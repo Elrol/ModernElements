@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_xenon_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_xenon_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:xenon_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_xenon_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_xenon_block"
+    ]
+  }
+}

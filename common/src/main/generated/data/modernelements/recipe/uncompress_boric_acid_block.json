@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:boric_acid_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:boric_acid_ingot"
+  }
+}

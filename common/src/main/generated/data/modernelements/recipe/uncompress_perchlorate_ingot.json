@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:perchlorate_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:perchlorate_nugget"
+  }
+}

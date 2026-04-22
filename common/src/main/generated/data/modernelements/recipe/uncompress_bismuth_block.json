@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:bismuth_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:bismuth_ingot"
+  }
+}

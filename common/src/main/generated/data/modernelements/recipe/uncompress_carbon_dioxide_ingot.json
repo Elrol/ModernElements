@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:carbon_dioxide_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:carbon_dioxide_nugget"
+  }
+}

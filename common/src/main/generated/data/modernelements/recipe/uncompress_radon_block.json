@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:radon_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:radon_ingot"
+  }
+}

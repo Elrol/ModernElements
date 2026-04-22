@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:lithium_cobalt_oxide_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:lithium_cobalt_oxide_nugget"
+  }
+}

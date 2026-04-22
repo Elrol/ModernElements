@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.elrol.arrow.modernelements.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "ItemMixin"
+  ],
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

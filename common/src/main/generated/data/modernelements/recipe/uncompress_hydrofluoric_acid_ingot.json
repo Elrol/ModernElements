@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:hydrofluoric_acid_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:hydrofluoric_acid_nugget"
+  }
+}

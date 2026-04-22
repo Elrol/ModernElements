@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:uncompress_thulium_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_thulium_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:thulium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_thulium_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:uncompress_thulium_ingot"
+    ]
+  }
+}

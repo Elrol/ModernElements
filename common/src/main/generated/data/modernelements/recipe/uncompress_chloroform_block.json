@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:chloroform_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:chloroform_ingot"
+  }
+}

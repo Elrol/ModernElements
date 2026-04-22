@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:cerium_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:cerium_ingot"
+  }
+}

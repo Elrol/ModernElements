@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:sodium_chloride_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:sodium_chloride_nugget"
+  }
+}

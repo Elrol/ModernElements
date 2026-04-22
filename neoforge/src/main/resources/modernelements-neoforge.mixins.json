@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.elrol.arrow.modernelements.neoforge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "FluidTypeMixin"
+  ],
+  "client": [
+    "GuiGraphicsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

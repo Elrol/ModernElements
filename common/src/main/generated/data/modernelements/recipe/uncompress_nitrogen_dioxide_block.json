@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:nitrogen_dioxide_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:nitrogen_dioxide_ingot"
+  }
+}

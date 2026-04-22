@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "modernelements:block/chemical_block"
+    }
+  }
+}

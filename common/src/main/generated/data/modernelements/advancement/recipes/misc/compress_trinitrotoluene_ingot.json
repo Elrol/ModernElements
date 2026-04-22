@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modernelements:compress_trinitrotoluene_ingot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_trinitrotoluene_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "modernelements:trinitrotoluene_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_trinitrotoluene_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modernelements:compress_trinitrotoluene_ingot"
+    ]
+  }
+}

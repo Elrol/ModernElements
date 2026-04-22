@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:tannic_acid_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:tannic_acid_ingot"
+  }
+}

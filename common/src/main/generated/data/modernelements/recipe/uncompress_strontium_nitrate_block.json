@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modernelements:strontium_nitrate_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "modernelements:strontium_nitrate_ingot"
+  }
+}
